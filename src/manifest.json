@@ -2,8 +2,8 @@
     "name" : "楠楠记账本",
     "appid" : "__UNI__FBE4932",
     "description" : "楠楠的个人账本：自动识别微信/支付宝消费，按预算实时提醒",
-    "versionName" : "1.0.8",
-    "versionCode" : 108,
+    "versionName" : "2.0.0",
+    "versionCode" : 200,
     "transformPx" : false,
     /* 5+App特有相关 */
     "app-plus" : {
