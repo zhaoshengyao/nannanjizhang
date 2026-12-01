@@ -63,7 +63,7 @@ function openRecord(id: string) { uni.navigateTo({ url: '/pages/record/record?id
           <view class="tile" :class="r.source">{{ store.catOf(r.catId).icon }}</view>
           <view class="li-main">
             <text class="li-t">{{ r.note || store.catOf(r.catId).name }}</text>
-            <text class="li-s"><text class="src src-{{ r.source }}">{{ srcName(r.source) }}</text> {{ timeLabel(r.ts) }} · {{ store.catOf(r.catId).name }}</text>
+            <text class="li-s"><text class="src" :class="'src-' + r.source">{{ srcName(r.source) }}</text> {{ timeLabel(r.ts) }} · {{ store.catOf(r.catId).name }}</text>
           </view>
           <text class="li-amt" :class="{ income: r.type === 'income' }">{{ r.type === 'income' ? '+' : '-' }}{{ num(r.amount) }}</text>
         </view>

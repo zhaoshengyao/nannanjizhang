@@ -79,7 +79,8 @@ const items = computed(() => [
   menu('阈值与告警', store.s.budget ? money(store.s.budget) : '未设置', '/pages/threshold/threshold', '🎯', 'green'),
   menu('分类管理', store.s.cats.length + ' 类', '/pages/categories/categories', '🏷', 'blue'),
   menu('自动记账', store.s.permission ? '监听中' : '未授权', '/pages/permission/permission', '🔔', 'amber'),
-  menu('导入账单', store.s.importStats ? '上次新增 ' + store.s.importStats.added + ' 笔' : '未导入', '/pages/import/import', '📥', 'violet')
+  menu('导入账单', store.s.importStats ? '上次新增 ' + store.s.importStats.added + ' 笔' : '未导入', '/pages/import/import', '📥', 'violet'),
+  menu('账单体检', '查重复 / 异常大额', '/pages/anomaly/anomaly', '🩺', 'gray')
 ])
 
 /** 导出全部账单为 CSV（微信/支付宝/Excel 均可打开） */

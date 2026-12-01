@@ -238,7 +238,7 @@ function adjustFromAlert() {
           <view class="li-main">
             <text class="li-t">{{ r.note || store.catOf(r.catId).name }}</text>
             <text class="li-s">
-              <text class="src src-{{ r.source }}">{{ srcName(r.source) }}</text>
+              <text class="src" :class="'src-' + r.source">{{ srcName(r.source) }}</text>
               {{ timeLabel(r.ts) }} · {{ store.catOf(r.catId).name }}
             </text>
           </view>

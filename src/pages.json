@@ -39,6 +39,18 @@
 		{
 			"path": "pages/record/record",
 			"style": { "navigationStyle": "custom" }
+		},
+		{
+			"path": "pages/catdetail/catdetail",
+			"style": { "navigationStyle": "custom" }
+		},
+		{
+			"path": "pages/report/report",
+			"style": { "navigationStyle": "custom" }
+		},
+		{
+			"path": "pages/anomaly/anomaly",
+			"style": { "navigationStyle": "custom" }
 		}
 	],
 	"globalStyle": {
